@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renovación de Votos - Dreams Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dreams-teal': '#008B8B',
+                        'dreams-gold': '#D4AF37',
+                        'sand': '#F5F5DC',
+                        'ocean': '#E0F7FA',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['"Lato"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), url('https://www.playadelcarmen.com/blog/wp-content/uploads/beach-weddings-in-cancun-title-image.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .hotel-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-700">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-serif font-bold text-dreams-teal">
+                        <i class="fas fa-gem mr-2 text-dreams-gold"></i>DREAMS CENTER
+                    </span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#experiencia" class="text-gray-600 hover:text-dreams-teal font-medium">La Experiencia</a>
+                    <a href="#hoteles" class="text-gray-600 hover:text-dreams-teal font-medium">Hoteles Recomendados</a>
+                    <a href="#vuelos" class="text-gray-600 hover:text-dreams-teal font-medium">Vuelos</a>
+                    <a href="#presupuesto" class="text-gray-600 hover:text-dreams-teal font-medium">Tu Inversión</a>
+                    <a href="#contacto" class="bg-dreams-teal text-white px-4 py-2 rounded-full hover:bg-teal-700 transition">Reservar Ahora</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-dreams-teal focus:outline-none">
+                        <i class="fas fa-bars fa-2x"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <a href="#experiencia" class="block py-2 px-4 text-sm hover:bg-gray-100">La Experiencia</a>
+            <a href="#hoteles" class="block py-2 px-4 text-sm hover:bg-gray-100">Hoteles Recomendados</a>
+            <a href="#vuelos" class="block py-2 px-4 text-sm hover:bg-gray-100">Vuelos</a>
+            <a href="#presupuesto" class="block py-2 px-4 text-sm hover:bg-gray-100">Tu Inversión</a>
+            <a href="#contacto" class="block py-2 px-4 text-sm text-dreams-teal font-bold">Reservar</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg h-screen flex items-center justify-center text-center px-4 relative">
+        <div class="max-w-4xl mx-auto text-white animate-fade-in-up">
+            <p class="text-xl md:text-2xl mb-4 font-light tracking-widest uppercase">Cancún, México • 11-14 Noviembre</p>
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 drop-shadow-lg leading-tight">
+                Reafirmando el "Sí"<br>en el Paraíso
+            </h1>
+            <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto drop-shadow-md">
+                Una celebración íntima de renovación de votos para 25 invitados, diseñada para unir a la familia frente al mar turquesa.
+            </p>
+            <a href="#hoteles" class="bg-dreams-gold text-white font-bold py-4 px-8 rounded-full shadow-lg hover:bg-yellow-600 transition transform hover:scale-105">
+                Ver Propuestas Exclusivas
+            </a>
+        </div>
+        <div class="absolute bottom-10 w-full text-center animate-bounce">
+            <i class="fas fa-chevron-down text-white text-3xl"></i>
+        </div>
+    </header>
+
+    <!-- Why November? -->
+    <section id="experiencia" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif text-dreams-teal mb-4">¿Por qué Noviembre en Cancún?</h2>
+                <div class="w-24 h-1 bg-dreams-gold mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+                <div class="p-6 bg-ocean rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow text-dreams-teal text-2xl">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Clima Perfecto</h3>
+                    <p class="text-gray-600">Adiós al calor extremo. Disfruta de una temperatura promedio de 26-28°C con brisa fresca y atardeceres despejados.</p>
+                </div>
+                <div class="p-6 bg-ocean rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow text-dreams-teal text-2xl">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Ambiente Familiar</h3>
+                    <p class="text-gray-600">Temporada ideal antes del pico navideño. Playas menos concurridas para que los niños jueguen con seguridad.</p>
+                </div>
+                <div class="p-6 bg-ocean rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow text-dreams-teal text-2xl">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Presupuesto Inteligente</h3>
+                    <p class="text-gray-600">Tarifas de temporada media que nos permiten acceder a hoteles superiores dentro de tu presupuesto de $2,000 MXN.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotel Recommendations -->
+    <section id="hoteles" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-serif text-dreams-teal mb-4">Nuestras Recomendaciones Top</h2>
+                <p class="max-w-2xl mx-auto text-gray-600">Seleccionadas cuidadosamente basándonos en tu presupuesto, la presencia de niños y la calidad de la playa.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Option A: Krystal -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hotel-card flex flex-col">
+                    <div class="relative h-64">
+                        <img src="https://img.grouponcdn.com/getaways/2PTo2LbKtDw2zcYsCTTNkv2J2gfZ/019816da_w-2000x1499/v1/t2700x1800.webp" alt="Krystal Cancun Beach" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-dreams-gold text-white px-3 py-1 rounded-md text-sm font-bold shadow">
+                            Opción Flexible
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="text-2xl font-serif font-bold text-gray-800 mb-2">Krystal Cancún</h3>
+                        <p class="text-sm text-gray-500 mb-4"><i class="fas fa-map-marker-alt mr-1"></i> Corazón de la Zona Hotelera</p>
+                        
+                        <div class="mb-6 flex-1">
+                            <p class="text-gray-600 mb-4">Ideal si buscas estar cerca de la acción pero con una playa tranquila para los niños. Su mayor ventaja es la flexibilidad en proveedores.</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Playa de oleaje suave (Punta Cancún).</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Tarifa aprox: <strong>$1,800 - $2,200 MXN</strong> p/p noche.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Paquete "Amor a tu Manera" desde $19,999 MXN.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> <strong>Sin fee excesivo</strong> para proveedores externos.</li>
+                            </ul>
+                        </div>
+                        <button onclick="document.getElementById('contacto').scrollIntoView()" class="w-full mt-auto border-2 border-dreams-teal text-dreams-teal font-bold py-2 rounded-lg hover:bg-dreams-teal hover:text-white transition">
+                            Cotizar Krystal
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Option B: Occidental -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hotel-card flex flex-col">
+                    <div class="relative h-64">
+                        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/107859884.jpg?k=e6f7d23eb7bc2bfeefc377ad1408ad8fbfc271d85574e3ef9af27944a79c1785&o=" alt="Occidental Tucancun Beach View" class="w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-dreams-teal text-white px-3 py-1 rounded-md text-sm font-bold shadow">
+                            Opción Familiar
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="text-2xl font-serif font-bold text-gray-800 mb-2">Occidental Tucancún</h3>
+                        <p class="text-sm text-gray-500 mb-4"><i class="fas fa-map-marker-alt mr-1"></i> Playa Marlin (Barceló Group)</p>
+                        
+                        <div class="mb-6 flex-1">
+                            <p class="text-gray-600 mb-4">Un Todo Incluido sólido con excelentes áreas para niños. Relación calidad-precio inmejorable para grupos familiares.</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Tres albercas espectaculares.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Tarifa aprox: <strong>Desde $2,100 MXN</strong> p/p noche.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Posibilidad de <strong>"Boda Gratis"</strong> o reducida con el grupo.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Club de niños con actividades supervisadas.</li>
+                            </ul>
+                        </div>
+                        <button onclick="document.getElementById('contacto').scrollIntoView()" class="w-full mt-auto bg-dreams-teal text-white font-bold py-2 rounded-lg hover:bg-teal-700 transition">
+                            Cotizar Occidental
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Paquete Boda Details -->
+    <section class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="bg-dreams-teal rounded-3xl p-8 md:p-12 text-white shadow-2xl relative overflow-hidden">
+                <!-- Decorative Circle -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-white opacity-10 rounded-full"></div>
+                
+                <div class="relative z-10 text-center md:text-left md:flex items-center justify-between">
+                    <div class="md:w-2/3">
+                        <h3 class="text-2xl md:text-3xl font-serif font-bold mb-4">¿Qué incluye tu Renovación de Votos?</h3>
+                        <p class="mb-6 opacity-90">Nos encargamos de los detalles para que tú solo disfrutes. Los paquetes sugeridos generalmente incluyen:</p>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm font-light">
+                            <li class="flex items-center"><i class="fas fa-heart text-dreams-gold mr-3"></i> Montaje de ceremonia en playa/gazebo</li>
+                            <li class="flex items-center"><i class="fas fa-music text-dreams-gold mr-3"></i> Sistema de audio para ceremonia</li>
+                            <li class="flex items-center"><i class="fas fa-glass-cheers text-dreams-gold mr-3"></i> Brindis con vino espumoso</li>
+                            <li class="flex items-center"><i class="fas fa-birthday-cake text-dreams-gold mr-3"></i> Pastel de boda simbólico</li>
+                            <li class="flex items-center"><i class="fas fa-utensils text-dreams-gold mr-3"></i> Cena semi-privada en restaurante</li>
+                            <li class="flex items-center"><i class="fas fa-user-tie text-dreams-gold mr-3"></i> Servicios de Coordinador de Bodas</li>
+                        </ul>
+                    </div>
+                    <div class="md:w-1/3 mt-8 md:mt-0 flex justify-center">
+                        <div class="bg-white text-dreams-teal p-6 rounded-xl shadow-lg text-center transform rotate-2 hover:rotate-0 transition">
+                            <p class="text-sm uppercase tracking-wide">Paquetes desde</p>
+                            <p class="text-4xl font-bold font-serif">$19,999</p>
+                            <p class="text-xs">MXN (Aprox)</p>
+                            <p class="text-xs mt-2 italic">*Para hasta 10-20 pax</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flight Details -->
+    <section id="vuelos" class="py-16 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-serif text-dreams-teal mb-2">Propuesta de Vuelos</h2>
+                <p class="text-gray-600">Conectividad ideal desde Chihuahua (CUU)</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                <div class="bg-dreams-teal text-white p-4 text-center">
+                    <p class="text-lg font-bold">Costo Aproximado: $5,500 MXN <span class="text-sm font-normal opacity-90">por persona (Redondo)</span></p>
+                </div>
+                
+                <div class="p-6 md:p-8 grid grid-cols-1 md:grid-cols-2 gap-8 divide-y md:divide-y-0 md:divide-x divide-gray-100">
+                    <!-- Outbound -->
+                    <div class="space-y-4">
+                        <div class="flex items-center text-dreams-gold font-bold mb-2">
+                            <i class="fas fa-plane-departure mr-3 text-xl"></i>
+                            <span>Vuelo de Ida • Mié 11 Nov</span>
+                        </div>
+                        <div class="flex justify-between items-center text-gray-700">
+                            <div class="text-center">
+                                <p class="text-2xl font-bold">06:42</p>
+                                <p class="text-xs text-gray-500">CUU</p>
+                            </div>
+                            <div class="flex-1 px-4 text-center">
+                                <div class="w-full h-px bg-gray-300 relative">
+                                    <div class="absolute -top-1.5 left-1/2 -ml-1.5 w-3 h-3 bg-gray-300 rounded-full"></div>
+                                </div>
+                                <p class="text-xs text-gray-400 mt-1">6h 05m • 1 Escala (MEX)</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-2xl font-bold">13:47</p>
+                                <p class="text-xs text-gray-500">CUN</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-400 text-center"><i class="fas fa-leaf mr-1"></i> 250 kg CO2e</p>
+                    </div>
+
+                    <!-- Inbound -->
+                    <div class="space-y-4 pt-6 md:pt-0">
+                        <div class="flex items-center text-dreams-teal font-bold mb-2">
+                            <i class="fas fa-plane-arrival mr-3 text-xl"></i>
+                            <span>Vuelo de Regreso • Sáb 14 Nov</span>
+                        </div>
+                        <div class="flex justify-between items-center text-gray-700">
+                            <div class="text-center">
+                                <p class="text-2xl font-bold">13:28</p>
+                                <p class="text-xs text-gray-500">CUN</p>
+                            </div>
+                            <div class="flex-1 px-4 text-center">
+                                <div class="w-full h-px bg-gray-300 relative">
+                                    <div class="absolute -top-1.5 left-1/2 -ml-1.5 w-3 h-3 bg-gray-300 rounded-full"></div>
+                                </div>
+                                <p class="text-xs text-gray-400 mt-1">7h 15m • 1 Escala (MEX)</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-2xl font-bold">19:43</p>
+                                <p class="text-xs text-gray-500">CUU</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-400 text-center"><i class="fas fa-leaf mr-1"></i> 257 kg CO2e</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Itinerary Preview -->
+    <section id="presupuesto" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-serif text-dreams-teal mb-10">Tu Itinerario Sugerido</h2>
+            
+            <div class="relative border-l-4 border-dreams-teal ml-6 md:ml-auto md:mr-auto pl-8 md:pl-0 text-left md:text-center space-y-12">
+                <!-- Day 1 -->
+                <div class="relative">
+                    <div class="absolute -left-12 md:left-1/2 md:-ml-4 w-8 h-8 bg-dreams-gold rounded-full border-4 border-white shadow"></div>
+                    <h4 class="text-xl font-bold text-gray-800">11 Nov: La Llegada</h4>
+                    <p class="text-gray-600">Check-in, cóctel de bienvenida y cena romántica relajada.</p>
+                </div>
+                <!-- Day 2 -->
+                <div class="relative">
+                    <div class="absolute -left-12 md:left-1/2 md:-ml-4 w-8 h-8 bg-dreams-teal rounded-full border-4 border-white shadow"></div>
+                    <h4 class="text-xl font-bold text-dreams-teal">12 Nov: El Gran Día</h4>
+                    <p class="text-gray-600">Mañana de spa/alberca. <br><strong>17:00 hrs:</strong> Ceremonia al atardecer.<br><strong>19:00 hrs:</strong> Cena de celebración.</p>
+                </div>
+                <!-- Day 3 -->
+                <div class="relative">
+                    <div class="absolute -left-12 md:left-1/2 md:-ml-4 w-8 h-8 bg-dreams-gold rounded-full border-4 border-white shadow"></div>
+                    <h4 class="text-xl font-bold text-gray-800">13 Nov: Día Familiar</h4>
+                    <p class="text-gray-600">Día libre para tours (Xcaret, Isla Mujeres) o disfrutar del Todo Incluido.</p>
+                </div>
+                <!-- Day 4 -->
+                <div class="relative">
+                    <div class="absolute -left-12 md:left-1/2 md:-ml-4 w-8 h-8 bg-gray-400 rounded-full border-4 border-white shadow"></div>
+                    <h4 class="text-xl font-bold text-gray-800">14 Nov: Despedida</h4>
+                    <p class="text-gray-600">Desayuno final y check-out con recuerdos inolvidables.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <section id="contacto" class="py-20 bg-gray-900 text-white text-center">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-serif mb-6">Hagamos realidad este sueño</h2>
+            <p class="text-gray-400 mb-10">Las fechas en noviembre se llenan rápido. Agenda una llamada de 15 minutos para bloquear tarifas y ver disponibilidad en tiempo real.</p>
+            
+            <form class="max-w-md mx-auto bg-gray-800 p-6 rounded-lg shadow-lg text-left mb-8">
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Nombre</label>
+                    <input type="text" placeholder="Tu nombre" class="w-full p-2 rounded text-gray-900">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Correo</label>
+                    <input type="email" placeholder="tucorreo@ejemplo.com" class="w-full p-2 rounded text-gray-900">
+                </div>
+                <button type="button" onclick="alert('Gracias! Un asesor de Dreams Center te contactará pronto.')" class="w-full bg-dreams-gold hover:bg-yellow-600 text-white font-bold py-3 rounded transition">
+                    Solicitar Cotización Formal
+                </button>
+            </form>
+
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-2xl hover:text-dreams-teal"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="text-2xl hover:text-dreams-teal"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-2xl hover:text-dreams-teal"><i class="fab fa-facebook"></i></a>
+            </div>
+            
+            <p class="text-xs text-gray-500">© 2024 Dreams Center. Especialistas en Bodas Destino. <br>Precios sujetos a disponibilidad y cambios sin previo aviso.</p>
+        </div>
+    </section>
+
+    <script>
+        // Mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
